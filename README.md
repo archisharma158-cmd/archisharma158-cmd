@@ -1,21 +1,11 @@
 # Hi, I'm Archi Sharma
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FFD166,50\:FFB703,100\:FB8500&height=180&section=header&text=ARCHI%20SHARMA&fontSize=42&fontColor=5C3100&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0\:FFD166,50\:FFB703,100\:FB8500\&height=180\&section=header\&text=ARCHI%20SHARMA\&fontSize=42\&fontColor=5C3100\&fontAlignY=38\&desc=Developer%20%7C%20AI%20%26%20ML%20Enthusiast\&descAlignY=58\&descSize=17)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FFD166,50\:FFB703,100\:FB8500&height=180&section=header&text=ARCHI%20SHARMA&fontSize=42&fontColor=5C3100&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0\:FFD166,50\:FFB703,100\:FB8500\&height=180\&section=header\&text=ARCHI%20SHARMA\&fontSize=42\&fontColor=5C3100\&fontAlignY=38\&desc=Developer%20%7C%20AI%20%26%20ML%20Enthusiast\&descAlignY=58\&descSize=17)" width="100%" /> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://archi-portfolio-gamma.vercel.app/](https://archi-portfolio-gamma.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Visit%20My%20Portfolio-FFB703?style=for-the-badge&logo=vercel&logoColor=5C3100](https://img.shields.io/badge/Visit%20My%20Portfolio-FFB703?style=for-the-badge\&logo=vercel\&logoColor=5C3100)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/archisharma158/](https://linkedin.com/in/archisharma158/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-FB8500?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-FB8500?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://archi-portfolio-gamma.vercel.app/](https://archi-portfolio-gamma.vercel.app/)">     \<img src="[https://img.shields.io/badge/Visit_My_Portfolio-FFB703?style=for-the-badge&logo=vercel&logoColor=5C3100](https://img.shields.io/badge/Visit_My_Portfolio-FFB703?style=for-the-badge\&logo=vercel\&logoColor=5C3100)" />   \</a> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=E76F00&center=true&vCenter=true&width=750&height=50&lines=Building+Ideas+Into+Real+Projects;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Interested+in+Research+%26+Development;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=2800\&pause=900\&color=E76F00\&center=true\&vCenter=true\&width=750\&height=50\&lines=Building+Ideas+Into+Real+Projects;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Interested+in+Research+%26+Development;Always+Learning%2C+Always+Building)" alt="Typing animation" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=E76F00&center=true&vCenter=true&width=750&height=50&lines=Building+Ideas+Into+Real+Projects;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Interested+in+Research+%26+Development](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=2800\&pause=900\&color=E76F00\&center=true\&vCenter=true\&width=750\&height=50\&lines=Building+Ideas+Into+Real+Projects;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Interested+in+Research+%26+Development)" /> \</p>
+
 
 ---
 
