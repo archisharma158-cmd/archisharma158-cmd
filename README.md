@@ -29,11 +29,15 @@ I'm a Computer Science student interested in building practical software solutio
 - [ML Prediction Models](https://github.com/archisharma158-cmd/ML-Prediction-Models) — Collection of machine learning projects.
 - [Laboratory Equipment Management System](https://github.com/archisharma158-cmd/Laboratory-Equipment-Management-System) — Database-driven management system.
 
-### GitHub Statistics
+### A Little More About My Journey
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=archisharma158-cmd&show_icons=true&theme=transparent)
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+things+that+solve+problems;Exploring+AI+%26+Machine+Learning;Learning+by+Building;Turning+Ideas+Into+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Building+things+that+solve+problems;Exploring+AI+%26+Machine+Learning;Learning+by+Building;Turning+Ideas+Into+Projects)" alt="Typing Animation" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=archisharma158-cmd&layout=compact&theme=transparent)
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=archisharma158-cmd&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=archisharma158-cmd\&theme=github-compact\&hide_border=true)" width="100%" alt="GitHub Contribution Activity" /> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=archisharma158-cmd&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=archisharma158-cmd\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" alt="GitHub Trophies" />
+\</p>
 
 ### Connect With Me
 
