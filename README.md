@@ -1,50 +1,46 @@
+# Hi, I'm Archi Sharma
 
-# Hi, I'm Archi Sharma 👋
+**B.Tech CSE (AI & ML) | Developer | AI & ML Enthusiast**
 
-### B.Tech CSE (AI & ML) Student | Aspiring AI Engineer
+[**Visit My Portfolio →**](https://archi-portfolio-gamma.vercel.app/)
 
-I'm an undergraduate student exploring Artificial Intelligence,
-Machine Learning and modern AI systems.
+I'm a Computer Science student interested in building practical software solutions and exploring Artificial Intelligence, Machine Learning, and emerging technologies.
 
-I enjoy understanding how algorithms work, implementing
-them through code, and building practical AI applications.
+### About Me
 
-### Areas of Interest
-- Machine Learning and Deep Learning
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI
-- Scientific Machine Learning (SciML)
-- Physics-Informed Neural Networks (PINNs)
+- Currently pursuing B.Tech in Computer Science (AI & ML).
+- Interested in Artificial Intelligence, Machine Learning, and Data Science.
+- Exploring Python, C, C++, and full-stack development.
+- Working on projects involving machine learning, backend development, and AI-powered applications.
+- Interested in research, problem-solving, and open-source development.
 
 ### Tech Stack
 
-**Languages:** Python, C++, SQL
+**Languages:** Python, C, C++, JavaScript, SQL
 
-**AI/ML:** PyTorch, TensorFlow, Scikit-learn, NumPy, Pandas
+**AI & Machine Learning:** NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, PyTorch
 
-**Tools:** Git, GitHub, VS Code, Jupyter, Linux
+**Tools & Technologies:** Git, GitHub, VS Code, Jupyter Notebook, HTML, CSS, FastAPI, Oracle Database
 
-**Development:** FastAPI, Flask, Streamlit, Docker
+### Featured Projects
 
-### Projects
+- [Personal Portfolio](https://archi-portfolio-gamma.vercel.app/) — My personal website featuring projects, skills, resume, and an AI-powered chatbot.
+- [Adaptive Concurrency Control](https://github.com/archisharma158-cmd/adaptive-concurrency-control) — Research project on adaptive concurrency control in distributed databases.
+- [ML Prediction Models](https://github.com/archisharma158-cmd/ML-Prediction-Models) — Collection of machine learning projects.
+- [Laboratory Equipment Management System](https://github.com/archisharma158-cmd/Laboratory-Equipment-Management-System) — Database-driven management system.
 
-- Brain Tumor Detection using Deep Learning
-- ProSpy – Fake Instagram Account Detection
-- Medify – Medicine Verification System
-- AGNITE – AI-based Satellite Fire Detection
+### GitHub Statistics
 
-### Currently Learning
-- Deep Learning and Neural Networks
-- Transformers and LLM Engineering
-- RAG and AI Agents
-- Scientific Machine Learning
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=archisharma158-cmd&show_icons=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=archisharma158-cmd&layout=compact&theme=transparent)
 
 ### Connect With Me
 
-- LinkedIn: https://linkedin.com/in/archisharma158/
-- GitHub: https://github.com/archisharma158-cmd
+- **Portfolio:** https://archi-portfolio-gamma.vercel.app/
+- **LinkedIn:** https://linkedin.com/in/archisharma158/
+- **GitHub:** https://github.com/archisharma158-cmd
 
 ---
 
-*Learning, building and exploring the possibilities of AI.*
+*Always learning, building, and exploring new ideas.*
